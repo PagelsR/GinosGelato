@@ -1,8 +1,8 @@
 {
-  "runId": "2026-11-30-run-183-cloud-scale",
-  "timestamp": "2026-11-30T21:07:35.216Z",
-  "date": "2026-11-30",
-  "runNumber": "183",
+  "runId": "2026-12-07-run-184-cloud-scale",
+  "timestamp": "2026-12-07T21:43:36.564Z",
+  "date": "2026-12-07",
+  "runNumber": "184",
   "total": 24,
   "passed": 18,
   "failed": 6,
@@ -10,10 +10,10 @@
   "chaosFailed": 0,
   "flaky": 5,
   "skipped": 0,
-  "duration": 52,
+  "duration": 51,
   "passRate": 75,
   "branch": "main",
-  "reportUrl": "https://pagelsr.github.io/GinosGelato/reports/2026-11-30-run-183-cloud-scale",
+  "reportUrl": "https://pagelsr.github.io/GinosGelato/reports/2026-12-07-run-184-cloud-scale",
   "runType": "cloud-scale",
   "workers": 20
 }
