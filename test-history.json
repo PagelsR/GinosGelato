@@ -3079,5 +3079,43 @@
     "reportUrl": "https://pagelsr.github.io/GinosGelato/reports/2026-12-21-run-186-cloud-scale",
     "runType": "cloud-scale",
     "workers": 20
+  },
+  {
+    "runId": "2026-12-28-run-187",
+    "timestamp": "2026-12-28T18:56:01.605Z",
+    "date": "2026-12-28",
+    "runNumber": "187",
+    "total": 38,
+    "passed": 30,
+    "failed": 8,
+    "regressionFailed": 2,
+    "chaosFailed": 6,
+    "flaky": 2,
+    "skipped": 0,
+    "duration": 388,
+    "passRate": 79,
+    "branch": "main",
+    "reportUrl": "https://pagelsr.github.io/GinosGelato/reports/2026-12-28-run-187",
+    "runType": "ci-runner",
+    "workers": 1
+  },
+  {
+    "runId": "2026-12-28-run-187-cloud-scale",
+    "timestamp": "2026-12-28T18:56:01.669Z",
+    "date": "2026-12-28",
+    "runNumber": "187",
+    "total": 24,
+    "passed": 23,
+    "failed": 1,
+    "regressionFailed": 1,
+    "chaosFailed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "duration": 52,
+    "passRate": 96,
+    "branch": "main",
+    "reportUrl": "https://pagelsr.github.io/GinosGelato/reports/2026-12-28-run-187-cloud-scale",
+    "runType": "cloud-scale",
+    "workers": 20
   }
 ]
